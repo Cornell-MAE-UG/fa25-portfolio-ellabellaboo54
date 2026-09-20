@@ -61,7 +61,7 @@ Motivated and hardworking Mechanical Engineering student seeking design educatio
   - Instructed group and private lessons to swimmers ages 3 to 12  to develop skills and confidence in water. Adapted lesson plans to the needs and temperaments of the students while maintaining curriculum requirements.
   - Monitored and ensured safety of patrons in water and on pool deck by administering first aid and responding promptly to emergencies. Communicated clearly and effectively to patrons pool rules, safety protocols, and emergency procedures to maintain order and safety.
   - Acted as an ambassador of all YMCA programs with a focus on membership and member engagement. 
-  
+
 ---
 
 #### Extracurricular Activities
